@@ -1,12 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Updated Application</title>
-    <meta http-equiv="refresh" content="3; url=main.html">
+    <script>
+        setTimeout(function() {
+            window.location.href = "main.html";
+        }, 3000);
+    </script>
 </head>
 <body>
-    <h1>Welcome to My Updated Application</h1>
-    <p>Successfully updated using Git and GitHub.</p>
-    <a href="main.html">Open Application</a>
+    <header>
+        <h1>Welcome to My Updated Application</h1>
+    </header>
+    <main>
+        <p>Successfully updated using Git and GitHub.</p>
+        <a href="main.html">Open Application</a>
+    </main>
 </body>
 </html>
